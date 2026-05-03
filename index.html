@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI CV Screening & Job Matching</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🤖</text></svg>">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI CV Screening Agent</h1>
+      <p>Intelligent Candidate Evaluation System</p>
+    </header>
+
+    <main>
+      <section class="input-section">
+        <div class="card">
+          <h2>Candidate CV</h2>
+          <textarea id="cvInput" placeholder="Paste candidate CV here (e.g. skills, experience)..." rows="12"></textarea>
+        </div>
+        <div class="card">
+          <h2>Job Description</h2>
+          <textarea id="jobInput" placeholder="Paste job requirements here (e.g. Python, SQL, React)..." rows="12"></textarea>
+        </div>
+      </section>
+
+      <button id="analyzeBtn" class="primary-btn">Analyze Candidate</button>
+
+      <section id="resultSection" class="result-section hidden">
+        <div class="card result-card">
+          <h2>Match Score</h2>
+          <div id="scoreBadge" class="badge score">0%</div>
+        </div>
+        
+        <div class="card result-card">
+          <h2>Fit Classification</h2>
+          <div id="fitBadge" class="badge classification">-</div>
+        </div>
+        
+        <div class="card result-card">
+          <h2>Matching Skills</h2>
+          <ul id="matchingSkills" class="skill-list"></ul>
+        </div>
+        
+        <div class="card result-card">
+          <h2>Missing Skills</h2>
+          <ul id="missingSkills" class="skill-list"></ul>
+        </div>
+        
+        <div class="card result-card" style="grid-column: 1 / -1;">
+          <h2>Interview Questions</h2>
+          <ul id="interviewQuestions" class="question-list"></ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 AI CV Screening Agent. Built for Premium Recruitment.</p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
